@@ -1,0 +1,4 @@
+interface:
+  display_name: "Academic Research Suite"
+  short_description: "Academic research, writing, review pipeline"
+  default_prompt: "Use $academic-research-suite to plan, research, write, review, or revise an academic manuscript with evidence and citation checks."
